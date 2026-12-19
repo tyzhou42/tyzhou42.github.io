@@ -58,7 +58,7 @@ Before CMU, I completed my Bachelor of Economics and Finance at [Tsinghua Univer
 
 ## Education
 
-- **Ph.D. in Information Systems and Management**, Carnegie Mellon University — Heinz College, 2025 – present
+- **Ph.D. in Information Systems and Management**, Carnegie Mellon University, 2025 – present
   - Advisor: Prof. Leman Akoglu
 - **Bachelor of Economics and Finance**, Tsinghua University, 2021 – 2025
   - Minor in Statistics
