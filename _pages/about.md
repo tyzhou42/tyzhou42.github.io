@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Tianyang Zhou — PhD student at CMU Heinz College. Reliability, efficiency, and interpretability of LLMs and LLM agents."
+excerpt: "Tianyang Zhou — PhD student at CMU Heinz College. LLM agents that learn from feedback: recursive self-improvement and RL post-training."
 author_profile: true
 redirect_from:
   - /about/
@@ -12,7 +12,7 @@ redirect_from:
 
 I am Tianyang Zhou (周天阳 in Chinese), a second-year PhD student in **Information Systems and Management** at [Heinz College](https://www.heinz.cmu.edu/), [Carnegie Mellon University](https://www.cmu.edu/), advised by Prof. [Leman Akoglu](https://www.andrew.cmu.edu/user/lakoglu/).
 
-My research focuses on the **reliability, efficiency, and interpretability of foundation models**, particularly large language models (LLMs) and LLM agents. I am especially interested in how agents can learn and improve from feedback, through both self-refinement of their workflows and RL post-training, to better tackle complex real-world tasks.
+My research focuses on **LLM agents that learn from feedback**, through recursive self-improvement and RL post-training. I am especially interested in autonomous ML engineering agents that improve their own harnesses and search strategies over time.
 
 Before CMU, I completed my Bachelor of Economics and Finance at [Tsinghua University](https://www.tsinghua.edu.cn/en/), with a minor in Statistics.
 
