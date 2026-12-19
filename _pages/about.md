@@ -62,6 +62,7 @@ Before CMU, I completed my Bachelor of Economics and Finance at [Tsinghua Univer
   - Advisor: Prof. Leman Akoglu
 - **Bachelor of Economics and Finance**, Tsinghua University, 2021 – 2025
   - Minor in Statistics
+- **Exchange Student**, University of Pennsylvania, Fall 2023
 
 <hr />
 
